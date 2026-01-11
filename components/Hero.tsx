@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
             </div>
 
             <p className="text-lg text-slate-600 mb-10 leading-relaxed max-w-xl">
-              Chega de promessas vazias. Aprenda como reprogramar seu metabolismo e entrar na dieta de vez com o método guiado pela Nutricionista Vanessa Schmidt.
+              Reprograme seu metabolismo com o método da Nutricionista Clínica e Esportiva <span className="font-bold text-blue-900">Vanessa Schmidt</span> (UFMG). 10 anos de experiência transformando corpos e mentes.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">
@@ -58,9 +58,7 @@ const Hero: React.FC = () => {
                 alt="Nutricionista Vanessa Schmidt - RESET 14" 
                 className="w-full object-cover aspect-[4/5] hover:scale-105 transition duration-700"
                 onError={(e) => {
-                  // Fallback para caso a foto ainda não tenha sido subida
                   e.currentTarget.src = "https://images.unsplash.com/photo-1559839734-2b71f1536783?auto=format&fit=crop&q=80&w=800&h=1000";
-                  e.currentTarget.title = "Renomeie sua foto para vanessa.jpg e suba para a pasta do projeto";
                 }}
               />
               

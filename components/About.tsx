@@ -26,26 +26,33 @@ const About: React.FC = () => {
             </div>
           </div>
           <div className="md:w-3/5">
-            <h2 className="text-3xl font-extrabold text-blue-900 mb-6">Olá, eu sou a Vanessa Schmidt</h2>
+            <h2 className="text-3xl font-extrabold text-blue-900 mb-6 italic">A ciência por trás do seu novo corpo</h2>
             <div className="space-y-4 text-slate-700 text-lg leading-relaxed">
               <p>
-                Sou nutricionista clínica e especialista em emagrecimento feminino comportamental. Ao longo dos últimos anos, ajudei milhares de mulheres a recuperarem sua autoestima através de uma alimentação consciente e sem restrições malucas.
+                Sou a <span className="text-blue-600 font-bold">Vanessa Schmidt</span>, Nutricionista Clínica e Esportiva com uma trajetória de <span className="font-bold">10 anos</span> transformando a saúde e a autoestima de milhares de mulheres.
               </p>
               <p>
-                Acredito que o emagrecimento começa na mente, mas é sustentado pelo conhecimento. Por isso criei o **RESET 14**, para ser a sua porta de entrada em um estilo de vida que você realmente consiga manter.
+                Minha abordagem une a ciência rigorosa à prática do dia a dia. Sou <span className="font-semibold">pós-graduada em Endocrinologia</span> e atualmente dedico minhas pesquisas ao <span className="font-semibold">Mestrado na UFMG</span>, focando no que há de mais avançado em questões corporais e metabolismo.
               </p>
-              <p className="font-bold text-blue-900">
-                Minha missão é mostrar que você pode sim ter o corpo que deseja, sem abrir mão do que você gosta de comer.
+              <p>
+                No **RESET 14**, eu trago toda essa bagagem acadêmica de forma simplificada. Meu objetivo é te dar as ferramentas para que você domine o seu metabolismo e não seja mais refém do efeito sanfona.
+              </p>
+              <p className="font-bold text-blue-900 border-l-4 border-blue-600 pl-4 italic">
+                "Não é apenas sobre comer menos, é sobre sinalizar corretamente para o seu corpo que ele pode — e deve — queimar gordura."
               </p>
             </div>
-            <div className="mt-8 flex gap-6">
+            <div className="mt-8 flex gap-10">
                <div className="text-center">
-                  <p className="text-2xl font-black text-blue-600">5k+</p>
-                  <p className="text-xs uppercase font-bold text-slate-500">Alunas</p>
+                  <p className="text-3xl font-black text-blue-600">10 anos</p>
+                  <p className="text-xs uppercase font-bold text-slate-500 tracking-widest">De Formada</p>
                </div>
                <div className="text-center">
-                  <p className="text-2xl font-black text-blue-600">8 anos</p>
-                  <p className="text-xs uppercase font-bold text-slate-500">Experiência</p>
+                  <p className="text-3xl font-black text-blue-600">UFMG</p>
+                  <p className="text-xs uppercase font-bold text-slate-500 tracking-widest">Mestrado</p>
+               </div>
+               <div className="text-center">
+                  <p className="text-3xl font-black text-blue-600">5k+</p>
+                  <p className="text-xs uppercase font-bold text-slate-500 tracking-widest">Vidas Impactadas</p>
                </div>
             </div>
           </div>
